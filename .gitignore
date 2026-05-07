@@ -1,0 +1,6 @@
+node_modules/
+screenshots/
+reports/
+test-results/
+.DS_Store
+*.log
